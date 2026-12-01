@@ -4,7 +4,7 @@
       "name": "PROS Project",
       "includePath": [
         "${workspaceFolder}/**",
-        "c:\\Users\\harri\\OneDrive - UAT\\VEX\\Pros_Codes\\PODSv2\\include",
+        "include/**",
         "c:\\Users\\harri\\OneDrive - UAT\\VEX\\Pros_Codes\\PODSv2(Current)\\include"
       ],
       "defines": [
